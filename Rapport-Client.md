@@ -48,4 +48,9 @@ Nous avons choisi Mysql pour pouvoir utiliser MariaDB offrant de meilleures perf
 Nous nous sommes posés moins de questions en ce qui concerne le serveur DNS. Nous avons choisi Bind9 pour des raisons de flexibilité, de sécurité et de facilité de configurations. Nous pouvons ajouter à cela les fréquentes mise à jour de cette technologie.
 
 **Service mail**
+
+Encore à choisir.
+
 **VoIp**
+
+Encore à choisir.

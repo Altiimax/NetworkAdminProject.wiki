@@ -18,7 +18,11 @@ Notre serveur DNS n’est actuellement que partiellement configuré, il nous res
 ### Schéma réseau Woody Toys
 
 Nous avons décidé de mettre nos serveurs dans une DMZ afin d’augmenter la sécurité de notre réseau en isolant bien les services que l’extérieur peut contacter (nos serveurs) par rapport au réseau interne composé des postes de travail des employés de Woody Toys.
-Nous avons décider d’isoler aussi la base de données dans un autre sous réseau qui augmente aussi la sécurité, ainsi si une personne malveillante arrive à infiltrer le réseau où se situe les serveurs, il y aura une barrière supplémentaire avant de pouvoir accéder aux données clients sauvegardées dans la base de données.En ce qui concerne le réseau interne nous avons décidé de découper les activités en trois Vlan:
+
+Nous avons décider d’isoler aussi la base de données dans un autre sous réseau qui augmente aussi la sécurité, ainsi si une personne malveillante arrive à infiltrer le réseau où se situe les serveurs, il y aura une barrière supplémentaire avant de pouvoir accéder aux données clients sauvegardées dans la base de données.
+
+En ce qui concerne le réseau interne nous avons décidé de découper les activités en trois Vlan:
+
 1. Vlan Direction(172.18.10.0/24): dans lequel nous retrouverons les terminaux de la direction et du secrétariat.
 2. Vlan Administration(172.18.20.0/24): nous avons ici regroupé les terminaux de la comptabilité et des commerciaux.
 3. Vlan Atelier(172.18.30.0/24): dans lequel nous aurons les postes de travail du hangar et de l’atelier de production.
